@@ -1,0 +1,63 @@
+# ==========================
+# Python
+# ==========================
+__pycache__/
+*.py[cod]
+*$py.class
+
+# ==========================
+# Virtual Environments
+# ==========================
+venv/
+.env/
+.env.*
+.venv/
+.env
+
+# ==========================
+# FastAPI / Uvicorn
+# ==========================
+*.log
+logs/
+uvicorn.log
+
+# ==========================
+# OS Files
+# ==========================
+.DS_Store
+Thumbs.db
+
+# ==========================
+# IDEs / Editors
+# ==========================
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# ==========================
+# Testing / Coverage
+# ==========================
+.pytest_cache/
+.coverage
+htmlcov/
+
+# ==========================
+# Build / Distribution
+# ==========================
+dist/
+build/
+*.egg-info/
+
+# ==========================
+# Database / Secrets
+# ==========================
+*.db
+*.sqlite3
+secrets/
+credentials.json
+
+# ==========================
+# Docker
+# ==========================
+.dockerignore
